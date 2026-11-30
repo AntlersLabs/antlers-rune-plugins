@@ -1,0 +1,23 @@
+#:schema ../plugin.schema.json
+id = "duck"
+name = "Antlers Labs Antler Duck"
+version = "0.1.0"
+# 1.0: the duck only uses the first contract's services and nodes, and runs in the browser too.
+contract = "1.0"
+description = "A rubber-duck debugging companion: explain the bug to an antlered duck, one question at a time"
+authors = ["Antlers Labs"]
+homepage = "https://antlerslabs.com"
+license = "MIT"
+
+# The explanation, and the question it is on, kept per session.
+[[stores]]
+name = "note"
+scope = "session"
+
+[[stores]]
+name = "step"
+scope = "session"
+
+# Every Quack, kept for the whole app.
+[[stores]]
+name = "quacks"

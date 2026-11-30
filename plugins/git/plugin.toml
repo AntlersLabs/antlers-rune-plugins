@@ -1,0 +1,12 @@
+#:schema ../plugin.schema.json
+id = "git"
+name = "Antlers Labs Git Cockpit"
+version = "0.2.0"
+# 1.5: status-danger-bg and status-danger-strong; every other call is 1.0.
+contract = "1.5"
+description = "Antlers Labs' git cockpit: a session's branch, changes and commits in the titlebar and a side panel, with stage, commit, push and pull"
+authors = ["Antlers Labs"]
+homepage = "https://antlerslabs.com"
+license = "MIT"
+# git runs on this machine, against the session's own folder: a remote server's folder is not here.
+os = ["windows", "macos", "linux"]

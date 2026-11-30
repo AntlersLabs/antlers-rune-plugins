@@ -1,0 +1,22 @@
+{
+  "panel.title": "Antler Duck",
+  "panel.description": "Antlers Labs' rubber-duck debugging companion",
+  "panel.subtitle": "Rubber-duck debugging",
+  "panel.note": "Your explanation",
+  "panel.placeholder": "Explain the bug to the duck…",
+  "panel.quack": "Quack",
+  "panel.reset": "Start over",
+  "panel.hint": "The duck only asks. Explaining it out loud is the point.",
+  "panel.count": "{{count}} quacks",
+  "panel.count.one": "1 quack",
+  "panel.count.other": "{{count}} quacks",
+  "panel.fresh.title": "Fresh eyes",
+  "panel.fresh.body": "The duck forgot everything. Start from the top.",
+  "duck.says": "The duck asks",
+  "question.1": "What did you expect to happen?",
+  "question.2": "What actually happened?",
+  "question.3": "What changed just before it broke?",
+  "question.4": "What have you tried, and what did each try tell you?",
+  "question.5": "What would make this bug impossible?",
+  "command.open": "Antler Duck: Explain a bug"
+}
